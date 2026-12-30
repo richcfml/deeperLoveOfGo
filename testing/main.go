@@ -9,25 +9,14 @@ type Book struct {
 }
 
 func main() {
-	// fmt.Println("Books in stock:")
-	// book := Book{
-	// 	Title:  "Sea Room",
-	// 	Author: "Adam Nicolson",
-	// 	Copies: 2,
-	// }
-
-	// printBook(book)
-
-	fmt.Println("It's all good!")
+	book := Book{
+		Title:  "Engineering In Plain Sight",
+		Author: "Grady Hillhouse",
+		Copies: 2,
+	}
+	fmt.Println(BookToString(book))
 }
 
-// func printBook(book Book) {
-
-// 	fmt.Printf("%v by %v - %v copies\n", book.Title, book.Author, book.Copies)
-
-// 	fmt.Println(book.Title, "by", book.Author, "-", book.Copies, "copies")
-// }
-
 func BookToString(book Book) string {
-	return fmt.Sprintf("OOPS %v by %v - %v copies", book.Title, book.Author, book.Copies)
+	return fmt.Sprintf("%v by %v (%v copies)", book.Title, book.Author, book.Copies)
 }

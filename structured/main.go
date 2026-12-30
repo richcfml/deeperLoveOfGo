@@ -18,7 +18,7 @@ func main() {
 
 	//printBook(book)
 
-	TestBookToString_FOrmatsBookInfoAsString()
+	TestBookToString_FormatsBookInfoAsString()
 	fmt.Println("It's all good!")
 }
 
@@ -33,7 +33,7 @@ func BookToString(book Book) string {
 	return fmt.Sprintf("%v by %v - %v copies", book.Title, book.Author, book.Copies)
 }
 
-func TestBookToString_FOrmatsBookInfoAsString() {
+func TestBookToString_FormatsBookInfoAsString() {
 	input := Book{
 		Title:  "Sea Room",
 		Author: "Adam Nicolson",
